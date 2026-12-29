@@ -5,3 +5,6 @@ edition = "2021"
 description = "Atto OS benchmarks foundation: latency reports with percentiles and WCET margin"
 
 [dependencies]
+
+[dev-dependencies]
+attos-observability = { git = "https://github.com/atto-os/atto-os-observability", rev = "bcece782d51c8c9dd45487e3fb9d3a325c513a5e" }
